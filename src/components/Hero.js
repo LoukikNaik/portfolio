@@ -132,6 +132,20 @@ const Hero = () => {
                   <FaEnvelope size={28} />
                 </motion.a>
               </motion.div>
+              <motion.p
+                className="mt-6 text-sm text-on-glass-muted leading-relaxed"
+                variants={itemVariants}
+              >
+                Wanna play a fun math game?{' '}
+                <a
+                  href="https://twentyfour.loukik.dev"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-sky-600 dark:text-sky-300 underline underline-offset-4 hover:text-cyan-600 dark:hover:text-cyan-300 transition-colors"
+                >
+                  Check it out here ↗
+                </a>
+              </motion.p>
             </div>
           </motion.div>
 
